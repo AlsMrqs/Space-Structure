@@ -7,7 +7,7 @@ import qualified Data.Map as Map
 import qualified Data.Set as Set
 
 import qualified Structure.Graph as Graph
-import qualified Structure.BFS as BFS
+import qualified Structure.Graph.BFS as BFS
 import qualified Prototype.Virtual as Virtual
 import qualified Universe
 import qualified Space

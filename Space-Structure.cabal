@@ -20,11 +20,13 @@ library
     import:           warnings
     exposed-modules:  
         MyLib,
+        Input.Mouse,
         Structure.Graph,
-        Structure.BFS,
+        Structure.Graph.BFS,
         Prototype.Virtual,
         Prototype.Ambient,
         Prototype.Game,
+        Prototype.Player,
         Utils.Generator,
         Utils.Conversor,
         Utils.Builder,

@@ -1,4 +1,4 @@
-module Structure.BFS where
+module Structure.Graph.BFS where
 
 import qualified Control.Monad.State as State
 import qualified Data.List as List
@@ -12,10 +12,10 @@ data BFS a = Struct [Graph.Vertex a] (Graph.Graph a)
 connected :: Ord a => Graph.Graph a -> [Graph.Graph a]
 connected = foldl f [] . Map.toList
     where
-    f l (k,v) = if any (Map.member k) l then l else (Structure.BFS.scan v) : l
+    f l (k,v) = if any (Map.member k) l then l else (Structure.Graph.BFS.scan v) : l
 
 scan :: Ord a => Graph.Vertex a -> Map.Map a (Graph.Vertex a)
-scan v = m where (Struct _ m) = Structure.BFS.start $ Struct [v] Map.empty
+scan v = m where (Struct _ m) = Structure.Graph.BFS.start $ Struct [v] Map.empty
 
 start :: Ord a => BFS a -> BFS a
 start (Struct l m) = maybe (Struct l m) (start . f) (List.uncons l)

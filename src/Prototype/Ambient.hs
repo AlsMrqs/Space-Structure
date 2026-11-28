@@ -17,15 +17,7 @@ import qualified Prototype.Game as Game
 newtype Circunference = Circunference { radius :: Double }
 newtype Ecliptic = Ecliptic { angle :: Double }
 
-data Team a = Team { group :: Graph.Graph a }
-
-data Player = Player 
-    { username   :: String 
-    , experience :: Double }
-    -- [!] , coord    :: Space.Point } {?}
-
 -- instance (Space.Coord a) => Space.Coord (Player a) where
 --     coord :: Space.Axis -> (Player a) -> Double
 --     coord Player = -- [!] Implement (Player attributes)
-
 

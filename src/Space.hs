@@ -8,6 +8,7 @@ class Coord a where
     coord :: Axis -> a -> Double
 
 newtype Point = Point (Double, Double, Double)
+    deriving (Show)
 
 instance Eq Point where
     (==) (Point a) (Point b) = a == b
